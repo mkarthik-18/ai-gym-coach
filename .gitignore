@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+data/
+*.sqlite*
+models/*
+!models/README.md
+*.task
+.pytest_cache/
